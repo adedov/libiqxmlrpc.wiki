@@ -16,4 +16,4 @@
 * Multi-threaded and single-threaded server options
 * Support for transparent character set conversion
 * Support for HTTP persistent connections
-* Security settings: maximum query size; custom IP firewall%
+* Security settings: maximum query size; custom IP firewall.
