@@ -7,4 +7,5 @@
   * [[Value Manipulations]]
   * [[Writing Client]]
   * [[Writing Server]]
+  * [[Windows Notes]]
 * [[Gratitudes]]
