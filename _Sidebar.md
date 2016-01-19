@@ -7,3 +7,4 @@
   * [[Value Manipulations]]
   * [[Writing Client]]
   * [[Writing Server]]
+* [[Gratitudes]]
