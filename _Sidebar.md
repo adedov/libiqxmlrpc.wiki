@@ -1,5 +1,6 @@
 * [[About|Home]]
   * [[Features]]
+  * [[Licensing]]
   * [[Platforms & Requirements]]
 * Guides
   * [[Build library|Building]]
