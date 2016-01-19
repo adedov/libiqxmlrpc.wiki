@@ -1,6 +1,6 @@
 # Quick Start
 
-Lets start with simple example that will demonstrate basic XML-RPC client.  This client example designed to be compatible with [[[guide:server#server-sample|server example]]].
+Lets start with simple example that will demonstrate basic XML-RPC client.  This client example designed to be compatible with [[server sample|Writing Server#server sample]].
 
 ```C++
     #include <iostream>
