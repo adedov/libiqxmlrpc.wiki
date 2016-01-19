@@ -55,8 +55,8 @@ An abstract base class iqxmlrpc::Client_base provides interface for client confi
 However, the first thing a developer need, is to create an instance of Client_base. Concrete sub-classes of Client_base take care of a transport used to communicate remote service. There is template class iqxmlrpc::Client<TRANSPORT> that should be used for instantiating Client_base children. User must specify appropriate TRANSPORT parameter for his situation, depending on transport required (HTTP or HTTPS).
 
 Possible options are:
-* iqxmlrpc::Http_client_connection {idx: iqxmlrpc::Http_client_connection }
-* iqxmlrpc::Https_client_connection {idx: iqxmlrpc::Https_client_connection }
+* iqxmlrpc::Http_client_connection
+* iqxmlrpc::Https_client_connection
 
 In a common case client creation code will look like a following:
 ```C++
